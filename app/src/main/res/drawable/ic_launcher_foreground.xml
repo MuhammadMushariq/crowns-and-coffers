@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Crowns & Coffers app icon: the gold shield-and-castle emblem from the splash screen.
+  Adaptive icons are 108x108; launchers may crop to the centre 66x66, so the emblem sits inside that.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Emblem is drawn on a 120x140 grid, scaled and centred into the safe zone -->
+    <group
+        android:scaleX="0.43"
+        android:scaleY="0.43"
+        android:translateX="28.2"
+        android:translateY="23.9">
+
+        <!-- Shield -->
+        <path
+            android:pathData="M10,10 L110,10 L110,70 Q110,115 60,135 Q10,115 10,70 Z"
+            android:fillColor="#00000000"
+            android:strokeColor="#D9A441"
+            android:strokeWidth="6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Castle: two crenellated towers joined by a wall -->
+        <path
+            android:pathData="M32,100 L32,50 L36,50 L36,54 L42,54 L42,50 L46,50 L46,64 L52,64 L52,60 L57,60 L57,64 L63,64 L63,60 L68,60 L68,64 L74,64 L74,50 L78,50 L78,54 L84,54 L84,50 L88,50 L88,100 Z"
+            android:fillColor="#00000000"
+            android:strokeColor="#D9A441"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Gate -->
+        <path
+            android:pathData="M54,100 L54,87 Q60,78 66,87 L66,100"
+            android:fillColor="#00000000"
+            android:strokeColor="#D9A441"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Flagpole and pennant -->
+        <path
+            android:pathData="M60,60 L60,36 M60,36 L72,40 L60,44"
+            android:fillColor="#00000000"
+            android:strokeColor="#D9A441"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
